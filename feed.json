@@ -10,6 +10,23 @@
     },
     "items": [
         {
+            "id": "https://okapping.github.io/posts/yarnholder-update-131/",
+            "url": "https://okapping.github.io/posts/yarnholder-update-131/",
+            "title": "【毛糸ホルダー】アップデートしました。(ver1.3.1)",
+            "summary": "毛糸ホルダーをバージョン1.3.1へアップデートしました。 今回の更新内容は以下です。&hellip;",
+            "content_html": "<p>毛糸ホルダーをバージョン1.3.1へアップデートしました。</p>\n<p>今回の更新内容は以下です。</p>\n<h2>iOS27にて表示が崩れていた箇所を修正しました。</h2>\n<p>以前紹介した、<a href=\"https://okapping.github.io/posts/swiftui-toolbar-keyboad-button-position/\">キーボード上のツールバーの完了ボタンが中央に来てしまう件</a>と<a href=\"https://okapping.github.io/posts/swiftui-auto-focus-apply/\">シートを開いた際にキーボード上のツールバーが表示されない件</a>を修正しました。</p>\n<h2>在庫詳細画面にて、追加した画像が即時反映されない問題を修正しました。</h2>\n<p>リリース直前の動作確認まで気が付かなかったのですが、在庫詳細の画面で画像を追加した後、画像が画面に反映されない不具合がありました。</p>\n<p>一度画面を戻ると反映はされていたようなのでしたが、気がつけず申し訳ないです。</p>\n<h2>在庫詳細画面にて、追加した画像が圧縮されていなかった問題を修正しました。</h2>\n<p>上記の問題に合わせて、カメラロールの画像を保存する際に、画像の圧縮をせず保存している不具合を発見しました。</p>\n<p>圧縮されない場合、アプリ容量の圧迫や、動作が重くなってしまうことが懸念されますので、遅くなりましたが修正いたしました。</p>\n<p> </p>\n<p>その他にも、追加機能の要望や不具合など何かありましたらお気軽にご連絡ください。</p>\n<p>よろしくお願いいたします。</p>",
+            "image": "https://okapping.github.io/media/posts/25/yarn_holder.webp",
+            "author": {
+                "name": "okapping"
+            },
+            "tags": [
+                   "毛糸ホルダー",
+                   "swiftUI"
+            ],
+            "date_published": "2026-11-29T21:47:00+09:00",
+            "date_modified": "2026-11-29T21:48:24+09:00"
+        },
+        {
             "id": "https://okapping.github.io/posts/pyxel-display-waving-text/",
             "url": "https://okapping.github.io/posts/pyxel-display-waving-text/",
             "title": "【pyxel】波打つ文字を表示したい！",
@@ -159,22 +176,6 @@
             ],
             "date_published": "2026-10-13T09:37:10+09:00",
             "date_modified": "2026-11-15T00:18:33+09:00"
-        },
-        {
-            "id": "https://okapping.github.io/posts/obsidian-underline-h2-tag/",
-            "url": "https://okapping.github.io/posts/obsidian-underline-h2-tag/",
-            "title": "【Obsidian】h2タグに端っこまで下線を引く！",
-            "summary": "はじめに 最近Obsidianを使い始めました。&hellip;",
-            "content_html": "<h2 data-sourcepos=\"1:1-1:15\">はじめに</h2>\n<p data-sourcepos=\"2:1-6:89\">最近Obsidianを使い始めました。</p>\n<p data-sourcepos=\"2:1-6:89\">前々からメモを外部のサーバーに上げたくないと思っていたので、出会えてHAPPYです。</p>\n<p data-sourcepos=\"2:1-6:89\">このqiitaもそうですが、h2タグ（## ）の装飾は幅いっぱいに下線があるのが基本なイメージがあり、Obsidianで書いたときも幅いっぱいに下線を表示したくなりました。</p>\n<h2 data-sourcepos=\"8:1-8:30\"><span id=\"本題下線を引く\" class=\"fragment\"></span>（本題）下線を引く</h2>\n<p data-sourcepos=\"9:1-11:68\">余計なのはなし。下線を引くのみです！<code>.obsidian/snippets/style.css</code>に以下コピペして、<code>設定＞外観＞SCCスニペット</code>から読み込めは完成！</p>\n<pre class=\"language-css line-numbers\"><code>body {\n  --line-color: rgba(128,128,128,1);\n}\n/* リーディングモード */\n.markdown-rendered h2{\n  border-bottom: solid 2px var(--line-color)\n}\n\n/* ライブプレビューモード */\n.HyperMD-header-2 {\n  border-bottom: solid 2px var(--line-color)\n}</code></pre>\n<p data-sourcepos=\"27:1-29:122\">↓ライブプレビューモードも、プレビューも両対応しています。<br>（画像はライブプレビュー）</p>\n<figure class=\"post__image\"><img loading=\"lazy\"  src=\"https://okapping.github.io/media/posts/15/image1.avif\" alt=\"\" width=\"1410\" height=\"1356\" sizes=\"(max-width: 1920px) 100vw, 1920px\" srcset=\"https://okapping.github.io/media/posts/15/responsive/image1-xs.avif 640w ,https://okapping.github.io/media/posts/15/responsive/image1-sm.avif 768w ,https://okapping.github.io/media/posts/15/responsive/image1-md.avif 1024w ,https://okapping.github.io/media/posts/15/responsive/image1-lg.avif 1366w ,https://okapping.github.io/media/posts/15/responsive/image1-xl.avif 1600w ,https://okapping.github.io/media/posts/15/responsive/image1-2xl.avif 1920w\"></figure>",
-            "author": {
-                "name": "okapping"
-            },
-            "tags": [
-                   "個人開発",
-                   "Obsidian"
-            ],
-            "date_published": "2026-08-08T21:57:00+09:00",
-            "date_modified": "2026-10-14T22:41:20+09:00"
         }
     ]
 }

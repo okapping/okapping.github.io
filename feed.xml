@@ -3,12 +3,49 @@
     <title>okapping&#x27;s Hello My Friend</title>
     <link href="https://okapping.github.io/feed.xml" rel="self" />
     <link href="https://okapping.github.io" />
-    <updated>2026-11-23T00:30:43+09:00</updated>
+    <updated>2026-11-29T21:48:24+09:00</updated>
     <author>
         <name>okapping</name>
     </author>
     <id>https://okapping.github.io</id>
 
+    <entry>
+        <title>【毛糸ホルダー】アップデートしました。(ver1.3.1)</title>
+        <author>
+            <name>okapping</name>
+        </author>
+        <link href="https://okapping.github.io/posts/yarnholder-update-131/"/>
+        <id>https://okapping.github.io/posts/yarnholder-update-131/</id>
+        <media:content url="https://okapping.github.io/media/posts/25/yarn_holder.webp" medium="image" />
+            <category term="毛糸ホルダー"/>
+            <category term="swiftUI"/>
+
+        <updated>2026-11-29T21:47:00+09:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://okapping.github.io/media/posts/25/yarn_holder.webp" alt="" />
+                    毛糸ホルダーをバージョン1.3.1へアップデートしました。 今回の更新内容は以下です。&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://okapping.github.io/media/posts/25/yarn_holder.webp" class="type:primaryImage" alt="" /></p>
+                <p>毛糸ホルダーをバージョン1.3.1へアップデートしました。</p>
+<p>今回の更新内容は以下です。</p>
+<h2>iOS27にて表示が崩れていた箇所を修正しました。</h2>
+<p>以前紹介した、<a href="https://okapping.github.io/posts/swiftui-toolbar-keyboad-button-position/">キーボード上のツールバーの完了ボタンが中央に来てしまう件</a>と<a href="https://okapping.github.io/posts/swiftui-auto-focus-apply/">シートを開いた際にキーボード上のツールバーが表示されない件</a>を修正しました。</p>
+<h2>在庫詳細画面にて、追加した画像が即時反映されない問題を修正しました。</h2>
+<p>リリース直前の動作確認まで気が付かなかったのですが、在庫詳細の画面で画像を追加した後、画像が画面に反映されない不具合がありました。</p>
+<p>一度画面を戻ると反映はされていたようなのでしたが、気がつけず申し訳ないです。</p>
+<h2>在庫詳細画面にて、追加した画像が圧縮されていなかった問題を修正しました。</h2>
+<p>上記の問題に合わせて、カメラロールの画像を保存する際に、画像の圧縮をせず保存している不具合を発見しました。</p>
+<p>圧縮されない場合、アプリ容量の圧迫や、動作が重くなってしまうことが懸念されますので、遅くなりましたが修正いたしました。</p>
+<p> </p>
+<p>その他にも、追加機能の要望や不具合など何かありましたらお気軽にご連絡ください。</p>
+<p>よろしくお願いいたします。</p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>【pyxel】波打つ文字を表示したい！</title>
         <author>
@@ -509,47 +546,6 @@ li.blogmura a {
 <p>最初のリンクを見つけるのに若干苦労したため、ここに書き残します。</p>
 <p>VSCode拡張機能の公式ページからVSIXがダウンロードできるようになるといいのにと思いました。</p>
 <p>VSCodiumでpyxelを開きたい人に届いてくれれば幸いです。</p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>【Obsidian】h2タグに端っこまで下線を引く！</title>
-        <author>
-            <name>okapping</name>
-        </author>
-        <link href="https://okapping.github.io/posts/obsidian-underline-h2-tag/"/>
-        <id>https://okapping.github.io/posts/obsidian-underline-h2-tag/</id>
-            <category term="個人開発"/>
-            <category term="Obsidian"/>
-
-        <updated>2026-08-08T21:57:00+09:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    はじめに 最近Obsidianを使い始めました。&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                <h2 data-sourcepos="1:1-1:15">はじめに</h2>
-<p data-sourcepos="2:1-6:89">最近Obsidianを使い始めました。</p>
-<p data-sourcepos="2:1-6:89">前々からメモを外部のサーバーに上げたくないと思っていたので、出会えてHAPPYです。</p>
-<p data-sourcepos="2:1-6:89">このqiitaもそうですが、h2タグ（## ）の装飾は幅いっぱいに下線があるのが基本なイメージがあり、Obsidianで書いたときも幅いっぱいに下線を表示したくなりました。</p>
-<h2 data-sourcepos="8:1-8:30"><span id="本題下線を引く" class="fragment"></span>（本題）下線を引く</h2>
-<p data-sourcepos="9:1-11:68">余計なのはなし。下線を引くのみです！<code>.obsidian/snippets/style.css</code>に以下コピペして、<code>設定＞外観＞SCCスニペット</code>から読み込めは完成！</p>
-<pre class="language-css line-numbers"><code>body {
-  --line-color: rgba(128,128,128,1);
-}
-/* リーディングモード */
-.markdown-rendered h2{
-  border-bottom: solid 2px var(--line-color)
-}
-
-/* ライブプレビューモード */
-.HyperMD-header-2 {
-  border-bottom: solid 2px var(--line-color)
-}</code></pre>
-<p data-sourcepos="27:1-29:122">↓ライブプレビューモードも、プレビューも両対応しています。<br>（画像はライブプレビュー）</p>
-<figure class="post__image"><img loading="lazy"  src="https://okapping.github.io/media/posts/15/image1.avif" alt="" width="1410" height="1356" sizes="(max-width: 1920px) 100vw, 1920px" srcset="https://okapping.github.io/media/posts/15/responsive/image1-xs.avif 640w ,https://okapping.github.io/media/posts/15/responsive/image1-sm.avif 768w ,https://okapping.github.io/media/posts/15/responsive/image1-md.avif 1024w ,https://okapping.github.io/media/posts/15/responsive/image1-lg.avif 1366w ,https://okapping.github.io/media/posts/15/responsive/image1-xl.avif 1600w ,https://okapping.github.io/media/posts/15/responsive/image1-2xl.avif 1920w"></figure>
             ]]>
         </content>
     </entry>
